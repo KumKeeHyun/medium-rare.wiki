@@ -23,7 +23,7 @@ type RefreshClaim struct {
 
 인증이 필요한 엔드포인트에 접근할 때 Access 토큰을 헤더에 담아서 요청해야 한다.
 
-## Event
+## Event Produce
 Medium Rare의 다른 마이크로서비스와 비동기 통신을 위해 Kafka의 특정 토픽으로 이벤트를 전달한다. 이벤트를 Kafka에 어떻게 전달할지 2가지 방법중에 고민했다.
 
 - A, B... 이벤트들을 모두 한 토픽에 전달, 각 메시지에는 이벤트를 식별하는 정보를 추가
